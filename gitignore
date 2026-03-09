@@ -1,0 +1,17 @@
+# Backend
+backend/target/
+backend/.mvn/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Python
+scraping/__pycache__/
+scraping/*.pyc
+scraping/telkron_catalogue.csv
+
+# IDE
+.idea/
+*.iml
+.vscode/
